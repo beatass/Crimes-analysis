@@ -2,7 +2,7 @@
 
 The analysis is intented to give the answer about the question of **crimes data commited in Boston (USA) between 2015 and 2018.  The exploratory data analysis (EDA)** is mostly aimed to answer a **few important questions** that come to mind:
 
-- Is it possible to predict where or when a crime will be committed?
+- Is it possible to predict where or when a crime will be committed? 
 - How have crimes changed over the years?
 - Does the frequency of crimes change over the day? Week? Year?
 - What types of crimes are most common?
@@ -44,7 +44,7 @@ And finnaly there is difficult to answer the question **Which areas of the city 
 
 ### Technologies
 
-The project was created with Python libraries:
+The **project** was created with Python libraries:
 
 - scikit-learn/pandas/numpy/matplotlib.
 
