@@ -49,12 +49,12 @@ The **project** was created with Python libraries:
 - scikit-learn/pandas/numpy/matplotlib.
 
 
-#### Running the project:
+#### Running the project: 
 
 - To run this project one can use **Jupyter Notebook or Google Colab**.
 
 
-#### Files in this repository
+#### Files in this repository 
 
 1. The **crimes_EDA.ipynb** file contains all the codes, plots and relevant descriptions of conducted analysis.
 
