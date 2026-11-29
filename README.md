@@ -15,12 +15,12 @@ The analysis is intented to give the answer about the question of **crimes data 
 **The dataset comes from Kaggle.**
 
 
-## Motivation
+## Motivation 
 
 In this study exploratory data analysis **(EDA)** with visualizations of crimes data of **Boston in USA** is used to answer to all of above questions.
 
 
-## Recap
+## Recap 
 
 The **crimes_EDA.ipynb file** contains some **EDA** to understand the nature of data about crimes and the underlying distribution in particular to resolve the goals/problems assumed and to answer to all of questions mentioned in the **Crimes Analysis section**.
 
@@ -54,7 +54,7 @@ The **project** was created with Python libraries:
 - To run this project one can use **Jupyter Notebook or Google Colab**.
 
 
-#### Files in this repository 
+#### Files in this repository  
 
 1. The **crimes_EDA.ipynb** file contains all the codes, plots and relevant descriptions of conducted analysis.
 
