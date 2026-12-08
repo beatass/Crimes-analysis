@@ -15,7 +15,7 @@ The analysis is intented to give the answer about the question of **crimes data 
 **The dataset comes from Kaggle.**
 
 
-## Motivation 
+## Motivation  
 
 In this study exploratory data analysis **(EDA)** with visualizations of crimes data of **Boston in USA** is used to answer to all of above questions.
 
@@ -49,7 +49,7 @@ The **project** was created with Python libraries:
 - scikit-learn/pandas/numpy/matplotlib.
 
 
-#### Running the project: 
+#### Running the project:  
 
 - To run this project one can use **Jupyter Notebook or Google Colab**.
 
